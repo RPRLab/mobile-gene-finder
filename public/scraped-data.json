@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-11-29T15:16:47.880Z",
+  "lastScraped": "2026-11-30T18:43:09.849Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -54,7 +54,7 @@
     },
     "coronaSPAdes": {
       "source": "github",
-      "stars": 975,
+      "stars": 976,
       "forks": 166,
       "openIssues": 306,
       "lastPush": "2026-10-22T22:42:40Z",
@@ -291,7 +291,7 @@
     },
     "metaviralSPAdes": {
       "source": "github",
-      "stars": 975,
+      "stars": 976,
       "forks": 166,
       "openIssues": 306,
       "lastPush": "2026-10-22T22:42:40Z",
@@ -401,7 +401,7 @@
     },
     "Pharokka": {
       "source": "github",
-      "stars": 239,
+      "stars": 238,
       "forks": 29,
       "openIssues": 16,
       "lastPush": "2026-11-23T22:22:40Z",
@@ -723,7 +723,7 @@
       "stars": 155,
       "forks": 21,
       "openIssues": 20,
-      "lastPush": "2026-11-27T15:23:06Z",
+      "lastPush": "2026-11-30T13:53:12Z",
       "archived": false,
       "description": "VIRify: detection of phages and eukaryotic viruses from metagenomic and metatranscriptomic assemblies",
       "license": "Apache-2.0",
@@ -946,7 +946,7 @@
     },
     "Plassembler": {
       "source": "github",
-      "stars": 92,
+      "stars": 91,
       "forks": 11,
       "openIssues": 9,
       "lastPush": "2026-10-27T06:35:47Z",
