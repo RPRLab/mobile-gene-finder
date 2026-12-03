@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-02T01:38:00.105Z",
+  "lastScraped": "2026-12-03T06:35:43.270Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -133,8 +133,8 @@
       "source": "github",
       "stars": 346,
       "forks": 64,
-      "openIssues": 132,
-      "lastPush": "2026-12-02T01:22:43Z",
+      "openIssues": 133,
+      "lastPush": "2026-12-02T23:51:32Z",
       "archived": false,
       "description": "Distilled and Refined Annotation of Metabolism: A tool for the annotation and curation of function for microbial and viral genomes",
       "license": "GPL-3.0",
@@ -1145,9 +1145,9 @@
     "VirMake": {
       "source": "github",
       "stars": 11,
-      "forks": 2,
+      "forks": 3,
       "openIssues": 3,
-      "lastPush": "2026-11-27T15:06:55Z",
+      "lastPush": "2026-12-02T14:25:11Z",
       "archived": false,
       "description": "VirMake is a Snakemake based pipeline that offers viral metagenic data analysis on paired-end data. It offers taxonomic and functional annotation, supports offline running and support for HPC cluster execution. It is made for Linux based systems and has been tested on SLURM cluster execution.",
       "license": "GPL-3.0",
@@ -1279,7 +1279,7 @@
       "stars": 34,
       "forks": 5,
       "openIssues": 1,
-      "lastPush": "2026-12-01T16:49:33Z",
+      "lastPush": "2026-12-02T10:41:43Z",
       "archived": false,
       "description": "PlasMAAG is a tool to recover plasmids and organisms from metagenomic samples",
       "license": "MIT",
