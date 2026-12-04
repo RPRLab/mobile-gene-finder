@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-03T06:35:43.270Z",
+  "lastScraped": "2026-12-04T14:30:40.603Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -109,7 +109,7 @@
     },
     "DeepVirFinder": {
       "source": "github",
-      "stars": 158,
+      "stars": 159,
       "forks": 32,
       "openIssues": 39,
       "lastPush": "2026-05-05T02:02:59Z",
@@ -131,7 +131,7 @@
     },
     "DRAMv": {
       "source": "github",
-      "stars": 346,
+      "stars": 347,
       "forks": 64,
       "openIssues": 133,
       "lastPush": "2026-12-02T23:51:32Z",
@@ -247,7 +247,7 @@
     },
     "ISEScan": {
       "source": "github",
-      "stars": 116,
+      "stars": 117,
       "forks": 18,
       "openIssues": 9,
       "lastPush": "2025-12-05T22:07:25Z",
@@ -401,7 +401,7 @@
     },
     "Pharokka": {
       "source": "github",
-      "stars": 238,
+      "stars": 239,
       "forks": 29,
       "openIssues": 16,
       "lastPush": "2026-11-23T22:22:40Z",
@@ -588,7 +588,7 @@
     },
     "VirSorter2": {
       "source": "github",
-      "stars": 305,
+      "stars": 306,
       "forks": 36,
       "openIssues": 118,
       "lastPush": "2024-11-28T08:00:09Z",
@@ -827,7 +827,7 @@
       "source": "github",
       "stars": 125,
       "forks": 8,
-      "openIssues": 30,
+      "openIssues": 33,
       "lastPush": "2026-10-13T11:52:55Z",
       "archived": false,
       "description": "Local version of the virus identification and analysis web server (tool set)  ",
@@ -869,7 +869,7 @@
     },
     "DefenseFinder": {
       "source": "github",
-      "stars": 190,
+      "stars": 192,
       "forks": 26,
       "openIssues": 0,
       "lastPush": "2026-09-01T11:07:11Z",
@@ -1012,7 +1012,7 @@
     },
     "CZ ID": {
       "source": "github",
-      "stars": 53,
+      "stars": 54,
       "forks": 15,
       "openIssues": 19,
       "lastPush": "2026-04-23T00:47:40Z",
@@ -1135,7 +1135,7 @@
       "source": "github",
       "stars": 125,
       "forks": 8,
-      "openIssues": 30,
+      "openIssues": 33,
       "lastPush": "2026-10-13T11:52:55Z",
       "archived": false,
       "description": "Local version of the virus identification and analysis web server (tool set)  ",
@@ -1144,10 +1144,10 @@
     },
     "VirMake": {
       "source": "github",
-      "stars": 11,
-      "forks": 3,
+      "stars": 14,
+      "forks": 4,
       "openIssues": 3,
-      "lastPush": "2026-12-02T14:25:11Z",
+      "lastPush": "2026-12-04T09:07:47Z",
       "archived": false,
       "description": "VirMake is a Snakemake based pipeline that offers viral metagenic data analysis on paired-end data. It offers taxonomic and functional annotation, supports offline running and support for HPC cluster execution. It is made for Linux based systems and has been tested on SLURM cluster execution.",
       "license": "GPL-3.0",
@@ -1279,7 +1279,7 @@
       "stars": 34,
       "forks": 5,
       "openIssues": 1,
-      "lastPush": "2026-12-02T10:41:43Z",
+      "lastPush": "2026-12-03T10:27:54Z",
       "archived": false,
       "description": "PlasMAAG is a tool to recover plasmids and organisms from metagenomic samples",
       "license": "MIT",
