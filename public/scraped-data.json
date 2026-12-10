@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-09T20:13:53.666Z",
+  "lastScraped": "2026-12-10T22:09:02.301Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -131,9 +131,9 @@
     },
     "DRAMv": {
       "source": "github",
-      "stars": 347,
+      "stars": 348,
       "forks": 64,
-      "openIssues": 133,
+      "openIssues": 134,
       "lastPush": "2026-12-07T07:39:17Z",
       "archived": false,
       "description": "Distilled and Refined Annotation of Metabolism: A tool for the annotation and curation of function for microbial and viral genomes",
@@ -904,7 +904,7 @@
       "source": "github",
       "stars": 86,
       "forks": 7,
-      "openIssues": 7,
+      "openIssues": 8,
       "lastPush": "2026-09-07T11:41:31Z",
       "archived": false,
       "description": "🫧🧬 From fragmented assemblies to high-quality bacteriophage genomes",
@@ -1147,7 +1147,7 @@
       "stars": 14,
       "forks": 4,
       "openIssues": 3,
-      "lastPush": "2026-12-08T13:44:18Z",
+      "lastPush": "2026-12-10T14:58:13Z",
       "archived": false,
       "description": "VirMake is a Snakemake based pipeline that offers viral metagenic data analysis on paired-end data. It offers taxonomic and functional annotation, supports offline running and support for HPC cluster execution. It is made for Linux based systems and has been tested on SLURM cluster execution.",
       "license": "GPL-3.0",
