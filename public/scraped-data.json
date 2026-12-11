@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-10T22:09:02.301Z",
+  "lastScraped": "2026-12-11T23:01:15.258Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -56,8 +56,8 @@
       "source": "github",
       "stars": 976,
       "forks": 167,
-      "openIssues": 301,
-      "lastPush": "2026-12-08T21:31:49Z",
+      "openIssues": 302,
+      "lastPush": "2026-12-11T22:11:11Z",
       "archived": false,
       "description": "SPAdes Genome Assembler",
       "license": "NOASSERTION",
@@ -293,8 +293,8 @@
       "source": "github",
       "stars": 976,
       "forks": 167,
-      "openIssues": 301,
-      "lastPush": "2026-12-08T21:31:49Z",
+      "openIssues": 302,
+      "lastPush": "2026-12-11T22:11:11Z",
       "archived": false,
       "description": "SPAdes Genome Assembler",
       "license": "NOASSERTION",
@@ -467,7 +467,7 @@
     },
     "PlasFlow": {
       "source": "github",
-      "stars": 112,
+      "stars": 113,
       "forks": 27,
       "openIssues": 17,
       "lastPush": "2021-06-28T17:00:50Z",
@@ -1079,7 +1079,7 @@
     "ProkBERT PhaStyle": {
       "source": "github",
       "stars": 24,
-      "forks": 9,
+      "forks": 10,
       "openIssues": 0,
       "lastPush": "2026-11-27T10:45:34Z",
       "archived": false,
@@ -1144,10 +1144,10 @@
     },
     "VirMake": {
       "source": "github",
-      "stars": 14,
+      "stars": 15,
       "forks": 4,
       "openIssues": 3,
-      "lastPush": "2026-12-10T14:58:13Z",
+      "lastPush": "2026-12-11T08:51:02Z",
       "archived": false,
       "description": "VirMake is a Snakemake based pipeline that offers viral metagenic data analysis on paired-end data. It offers taxonomic and functional annotation, supports offline running and support for HPC cluster execution. It is made for Linux based systems and has been tested on SLURM cluster execution.",
       "license": "GPL-3.0",
