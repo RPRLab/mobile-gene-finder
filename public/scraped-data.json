@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-11T23:01:15.258Z",
+  "lastScraped": "2026-12-12T21:47:00.209Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -57,7 +57,7 @@
       "stars": 976,
       "forks": 167,
       "openIssues": 302,
-      "lastPush": "2026-12-11T22:11:11Z",
+      "lastPush": "2026-12-12T07:58:07Z",
       "archived": false,
       "description": "SPAdes Genome Assembler",
       "license": "NOASSERTION",
@@ -294,7 +294,7 @@
       "stars": 976,
       "forks": 167,
       "openIssues": 302,
-      "lastPush": "2026-12-11T22:11:11Z",
+      "lastPush": "2026-12-12T07:58:07Z",
       "archived": false,
       "description": "SPAdes Genome Assembler",
       "license": "NOASSERTION",
