@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-12T21:47:00.209Z",
+  "lastScraped": "2026-12-13T21:04:12.846Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -164,7 +164,7 @@
     },
     "geNomad": {
       "source": "github",
-      "stars": 347,
+      "stars": 348,
       "forks": 28,
       "openIssues": 71,
       "lastPush": "2026-10-14T04:18:01Z",
@@ -1122,7 +1122,7 @@
     },
     "MetaPhlAn 4": {
       "source": "github",
-      "stars": 437,
+      "stars": 438,
       "forks": 99,
       "openIssues": 2,
       "lastPush": "2026-11-26T12:44:24Z",
