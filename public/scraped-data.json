@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-19T11:40:26.515Z",
+  "lastScraped": "2026-12-20T11:48:18.043Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -131,10 +131,10 @@
     },
     "DRAMv": {
       "source": "github",
-      "stars": 349,
+      "stars": 348,
       "forks": 66,
-      "openIssues": 131,
-      "lastPush": "2026-12-19T09:40:57Z",
+      "openIssues": 132,
+      "lastPush": "2026-12-20T05:38:14Z",
       "archived": false,
       "description": "Distilled and Refined Annotation of Metabolism: A tool for the annotation and curation of function for microbial and viral genomes",
       "license": "GPL-3.0",
