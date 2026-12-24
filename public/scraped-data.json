@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-23T13:20:07.222Z",
+  "lastScraped": "2026-12-24T13:29:29.195Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -327,7 +327,7 @@
       "stars": 40,
       "forks": 8,
       "openIssues": 25,
-      "lastPush": "2024-12-20T17:40:44Z",
+      "lastPush": "2026-12-23T16:12:53Z",
       "archived": false,
       "description": "Rapid discovery of novel prophages using biological feature engineering and machine learning",
       "license": "GPL-3.0",
