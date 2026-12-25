@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-24T13:29:29.195Z",
+  "lastScraped": "2026-12-25T13:18:56.440Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -166,8 +166,8 @@
       "source": "github",
       "stars": 350,
       "forks": 27,
-      "openIssues": 71,
-      "lastPush": "2026-10-14T04:18:01Z",
+      "openIssues": 70,
+      "lastPush": "2026-12-24T17:26:46Z",
       "archived": false,
       "description": "geNomad: Identification of mobile genetic elements",
       "license": "NOASSERTION",
@@ -600,7 +600,7 @@
     "vRhyme": {
       "source": "github",
       "stars": 79,
-      "forks": 15,
+      "forks": 14,
       "openIssues": 34,
       "lastPush": "2022-07-13T00:13:53Z",
       "archived": false,
@@ -709,7 +709,7 @@
     },
     "VIPtree": {
       "source": "github",
-      "stars": 37,
+      "stars": 38,
       "forks": 9,
       "openIssues": 5,
       "lastPush": "2026-05-25T05:22:24Z",
@@ -1144,10 +1144,10 @@
     },
     "VirMake": {
       "source": "github",
-      "stars": 17,
+      "stars": 18,
       "forks": 5,
       "openIssues": 3,
-      "lastPush": "2026-12-23T13:19:21Z",
+      "lastPush": "2026-12-25T12:39:51Z",
       "archived": false,
       "description": "VirMake is a Snakemake based pipeline that offers viral metagenic data analysis on paired-end data. It offers taxonomic and functional annotation, supports offline running and support for HPC cluster execution. It is made for Linux based systems and has been tested on SLURM cluster execution.",
       "license": "GPL-3.0",
@@ -1277,8 +1277,8 @@
     "PlasMAAG": {
       "source": "github",
       "stars": 34,
-      "forks": 5,
-      "openIssues": 2,
+      "forks": 6,
+      "openIssues": 4,
       "lastPush": "2026-12-03T10:27:54Z",
       "archived": false,
       "description": "PlasMAAG is a tool to recover plasmids and organisms from metagenomic samples",
