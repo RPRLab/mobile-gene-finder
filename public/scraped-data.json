@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-25T13:18:56.440Z",
+  "lastScraped": "2026-12-26T12:39:15.312Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -54,8 +54,8 @@
     },
     "coronaSPAdes": {
       "source": "github",
-      "stars": 978,
-      "forks": 167,
+      "stars": 979,
+      "forks": 166,
       "openIssues": 303,
       "lastPush": "2026-12-15T00:30:51Z",
       "archived": false,
@@ -167,7 +167,7 @@
       "stars": 350,
       "forks": 27,
       "openIssues": 70,
-      "lastPush": "2026-12-24T17:26:46Z",
+      "lastPush": "2026-12-25T21:50:38Z",
       "archived": false,
       "description": "geNomad: Identification of mobile genetic elements",
       "license": "NOASSERTION",
@@ -188,7 +188,7 @@
       "source": "github",
       "stars": 61,
       "forks": 14,
-      "openIssues": 32,
+      "openIssues": 33,
       "lastPush": "2025-09-23T07:10:26Z",
       "archived": false,
       "description": "hecatomb is a virome analysis pipeline for analysis of Illumina sequence data",
@@ -291,8 +291,8 @@
     },
     "metaviralSPAdes": {
       "source": "github",
-      "stars": 978,
-      "forks": 167,
+      "stars": 979,
+      "forks": 166,
       "openIssues": 303,
       "lastPush": "2026-12-15T00:30:51Z",
       "archived": false,
@@ -1147,7 +1147,7 @@
       "stars": 18,
       "forks": 5,
       "openIssues": 3,
-      "lastPush": "2026-12-25T12:39:51Z",
+      "lastPush": "2026-12-25T13:56:39Z",
       "archived": false,
       "description": "VirMake is a Snakemake based pipeline that offers viral metagenic data analysis on paired-end data. It offers taxonomic and functional annotation, supports offline running and support for HPC cluster execution. It is made for Linux based systems and has been tested on SLURM cluster execution.",
       "license": "GPL-3.0",
