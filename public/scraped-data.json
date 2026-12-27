@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-26T12:39:15.312Z",
+  "lastScraped": "2026-12-27T12:51:24.035Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -54,10 +54,10 @@
     },
     "coronaSPAdes": {
       "source": "github",
-      "stars": 979,
+      "stars": 980,
       "forks": 166,
-      "openIssues": 303,
-      "lastPush": "2026-12-15T00:30:51Z",
+      "openIssues": 301,
+      "lastPush": "2026-12-26T20:44:10Z",
       "archived": false,
       "description": "SPAdes Genome Assembler",
       "license": "NOASSERTION",
@@ -167,7 +167,7 @@
       "stars": 350,
       "forks": 27,
       "openIssues": 70,
-      "lastPush": "2026-12-25T21:50:38Z",
+      "lastPush": "2026-12-26T22:19:10Z",
       "archived": false,
       "description": "geNomad: Identification of mobile genetic elements",
       "license": "NOASSERTION",
@@ -291,10 +291,10 @@
     },
     "metaviralSPAdes": {
       "source": "github",
-      "stars": 979,
+      "stars": 980,
       "forks": 166,
-      "openIssues": 303,
-      "lastPush": "2026-12-15T00:30:51Z",
+      "openIssues": 301,
+      "lastPush": "2026-12-26T20:44:10Z",
       "archived": false,
       "description": "SPAdes Genome Assembler",
       "license": "NOASSERTION",
