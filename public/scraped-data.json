@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-27T12:51:24.035Z",
+  "lastScraped": "2026-12-28T15:52:41.065Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -167,7 +167,7 @@
       "stars": 350,
       "forks": 27,
       "openIssues": 70,
-      "lastPush": "2026-12-26T22:19:10Z",
+      "lastPush": "2026-12-27T15:32:36Z",
       "archived": false,
       "description": "geNomad: Identification of mobile genetic elements",
       "license": "NOASSERTION",
@@ -588,7 +588,7 @@
     },
     "VirSorter2": {
       "source": "github",
-      "stars": 305,
+      "stars": 306,
       "forks": 35,
       "openIssues": 118,
       "lastPush": "2024-11-28T08:00:09Z",
@@ -825,7 +825,7 @@
     },
     "PhaBox": {
       "source": "github",
-      "stars": 126,
+      "stars": 127,
       "forks": 8,
       "openIssues": 33,
       "lastPush": "2026-12-07T14:35:24Z",
@@ -849,8 +849,8 @@
       "source": "github",
       "stars": 43,
       "forks": 4,
-      "openIssues": 5,
-      "lastPush": "2026-04-20T20:37:12Z",
+      "openIssues": 4,
+      "lastPush": "2026-12-28T15:16:33Z",
       "archived": false,
       "description": "Workflow to assign Taxonomy to a bacteriophage genome isolate",
       "license": "MIT",
@@ -1123,7 +1123,7 @@
     "MetaPhlAn 4": {
       "source": "github",
       "stars": 439,
-      "forks": 99,
+      "forks": 98,
       "openIssues": 2,
       "lastPush": "2026-11-26T12:44:24Z",
       "archived": false,
@@ -1133,7 +1133,7 @@
     },
     "PhaBOX2": {
       "source": "github",
-      "stars": 126,
+      "stars": 127,
       "forks": 8,
       "openIssues": 33,
       "lastPush": "2026-12-07T14:35:24Z",
@@ -1147,7 +1147,7 @@
       "stars": 18,
       "forks": 5,
       "openIssues": 3,
-      "lastPush": "2026-12-25T13:56:39Z",
+      "lastPush": "2026-12-28T10:28:04Z",
       "archived": false,
       "description": "VirMake is a Snakemake based pipeline that offers viral metagenic data analysis on paired-end data. It offers taxonomic and functional annotation, supports offline running and support for HPC cluster execution. It is made for Linux based systems and has been tested on SLURM cluster execution.",
       "license": "GPL-3.0",
