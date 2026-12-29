@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-28T15:52:41.065Z",
+  "lastScraped": "2026-12-29T14:43:57.172Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -775,7 +775,7 @@
     },
     "ViWrap": {
       "source": "github",
-      "stars": 92,
+      "stars": 93,
       "forks": 24,
       "openIssues": 38,
       "lastPush": "2024-12-27T07:30:20Z",
@@ -1147,7 +1147,7 @@
       "stars": 18,
       "forks": 5,
       "openIssues": 3,
-      "lastPush": "2026-12-28T10:28:04Z",
+      "lastPush": "2026-12-29T12:34:51Z",
       "archived": false,
       "description": "VirMake is a Snakemake based pipeline that offers viral metagenic data analysis on paired-end data. It offers taxonomic and functional annotation, supports offline running and support for HPC cluster execution. It is made for Linux based systems and has been tested on SLURM cluster execution.",
       "license": "GPL-3.0",
@@ -1279,7 +1279,7 @@
       "stars": 34,
       "forks": 6,
       "openIssues": 4,
-      "lastPush": "2026-12-03T10:27:54Z",
+      "lastPush": "2026-12-29T11:34:46Z",
       "archived": false,
       "description": "PlasMAAG is a tool to recover plasmids and organisms from metagenomic samples",
       "license": "MIT",
