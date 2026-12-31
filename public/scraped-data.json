@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-30T13:51:38.787Z",
+  "lastScraped": "2026-12-31T14:03:44.601Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -54,7 +54,7 @@
     },
     "coronaSPAdes": {
       "source": "github",
-      "stars": 980,
+      "stars": 981,
       "forks": 166,
       "openIssues": 301,
       "lastPush": "2026-12-26T20:44:10Z",
@@ -291,7 +291,7 @@
     },
     "metaviralSPAdes": {
       "source": "github",
-      "stars": 980,
+      "stars": 981,
       "forks": 166,
       "openIssues": 301,
       "lastPush": "2026-12-26T20:44:10Z",
@@ -665,7 +665,7 @@
     },
     "mobileOG-db": {
       "source": "github",
-      "stars": 53,
+      "stars": 54,
       "forks": 7,
       "openIssues": 3,
       "lastPush": "2026-07-30T15:07:23Z",
@@ -1147,7 +1147,7 @@
       "stars": 18,
       "forks": 5,
       "openIssues": 3,
-      "lastPush": "2026-12-30T11:44:54Z",
+      "lastPush": "2026-12-30T15:18:04Z",
       "archived": false,
       "description": "VirMake is a Snakemake based pipeline that offers viral metagenic data analysis on paired-end data. It offers taxonomic and functional annotation, supports offline running and support for HPC cluster execution. It is made for Linux based systems and has been tested on SLURM cluster execution.",
       "license": "GPL-3.0",
