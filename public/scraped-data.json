@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2026-12-31T14:03:44.601Z",
+  "lastScraped": "2027-01-01T14:42:30.564Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -164,7 +164,7 @@
     },
     "geNomad": {
       "source": "github",
-      "stars": 350,
+      "stars": 351,
       "forks": 27,
       "openIssues": 70,
       "lastPush": "2026-12-27T15:32:36Z",
@@ -425,7 +425,7 @@
       "source": "github",
       "stars": 87,
       "forks": 23,
-      "openIssues": 0,
+      "openIssues": 1,
       "lastPush": "2026-05-01T01:51:58Z",
       "archived": false,
       "description": "Prediction of prophages from bacterial genomes",
