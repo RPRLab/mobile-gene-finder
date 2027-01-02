@@ -1,5 +1,5 @@
 {
-  "lastScraped": "2027-01-01T14:42:30.564Z",
+  "lastScraped": "2027-01-02T13:15:23.066Z",
   "toolCount": 123,
   "data": {
     "Bacant": {
@@ -413,7 +413,7 @@
     "Phigaro": {
       "source": "github",
       "stars": 53,
-      "forks": 15,
+      "forks": 14,
       "openIssues": 3,
       "lastPush": "2024-01-08T18:29:37Z",
       "archived": false,
@@ -425,8 +425,8 @@
       "source": "github",
       "stars": 87,
       "forks": 23,
-      "openIssues": 1,
-      "lastPush": "2026-05-01T01:51:58Z",
+      "openIssues": 3,
+      "lastPush": "2027-01-02T09:09:39Z",
       "archived": false,
       "description": "Prediction of prophages from bacterial genomes",
       "license": "MIT",
@@ -902,7 +902,7 @@
     },
     "Phables": {
       "source": "github",
-      "stars": 86,
+      "stars": 87,
       "forks": 7,
       "openIssues": 8,
       "lastPush": "2026-09-07T11:41:31Z",
@@ -1147,7 +1147,7 @@
       "stars": 18,
       "forks": 5,
       "openIssues": 3,
-      "lastPush": "2026-12-30T15:18:04Z",
+      "lastPush": "2027-01-01T14:48:14Z",
       "archived": false,
       "description": "VirMake is a Snakemake based pipeline that offers viral metagenic data analysis on paired-end data. It offers taxonomic and functional annotation, supports offline running and support for HPC cluster execution. It is made for Linux based systems and has been tested on SLURM cluster execution.",
       "license": "GPL-3.0",
